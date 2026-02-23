@@ -96,5 +96,421 @@
     "vib_psbassoon_g2_v2_1": "vib/PSBassoon_G2_v2_1.wav",
     "vib_psbassoon_g3_v1_1": "vib/PSBassoon_G3_v1_1.wav",
     "vib_psbassoon_g3_v2_1": "vib/PSBassoon_G3_v2_1.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "A#0",
+      "sample": "sus_psbassoon_as0_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "A#0",
+      "sample": "stac_psbassoon_as0_v2_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "A#0",
+      "sample": "sus_psbassoon_as0_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C#1",
+      "sample": "sus_psbassoon_cs1_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C#1",
+      "sample": "sus_psbassoon_cs1_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "D1",
+      "sample": "stac_psbassoon_d1_v2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "F1",
+      "sample": "stac_psbassoon_f1_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "F1",
+      "sample": "sus_psbassoon_f1_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "F1",
+      "sample": "stac_psbassoon_f1_v2_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "F1",
+      "sample": "sus_psbassoon_f1_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G1",
+      "sample": "vib_psbassoon_g1_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G1",
+      "sample": "vib_psbassoon_g1_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "A1",
+      "sample": "stac_psbassoon_a1_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "A1",
+      "sample": "sus_psbassoon_a1_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "A1",
+      "sample": "vib_psbassoon_a1_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "A1",
+      "sample": "stac_psbassoon_a1_v2_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "A1",
+      "sample": "sus_psbassoon_a1_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "A1",
+      "sample": "vib_psbassoon_a1_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "A#1",
+      "sample": "sus_psbassoon_as1_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "A#1",
+      "sample": "sus_psbassoon_as1_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C2",
+      "sample": "stac_psbassoon_c2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C2",
+      "sample": "sus_psbassoon_c2_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C2",
+      "sample": "vib_psbassoon_c2_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C2",
+      "sample": "stac_psbassoon_c2_v2_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C2",
+      "sample": "sus_psbassoon_c2_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C2",
+      "sample": "vib_psbassoon_c2_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "D#2",
+      "sample": "stac_psbassoon_ds2_v2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E2",
+      "sample": "stac_psbassoon_e2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "E2",
+      "sample": "stac_psbassoon_e2_v2_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G2",
+      "sample": "stac_psbassoon_g2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G2",
+      "sample": "sus_psbassoon_g2_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G2",
+      "sample": "vib_psbassoon_g2_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G2",
+      "sample": "stac_psbassoon_g2_v2_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G2",
+      "sample": "sus_psbassoon_g2_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G2",
+      "sample": "vib_psbassoon_g2_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "A2",
+      "sample": "stac_psbassoon_a2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "A2",
+      "sample": "stac_psbassoon_a2_v2_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "A2",
+      "sample": "vib_psbassoon_a2_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "stac_psbassoon_c3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C3",
+      "sample": "sus_psbassoon_c3_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C3",
+      "sample": "vib_psbassoon_c3_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C3",
+      "sample": "stac_psbassoon_c3_v2_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "sus_psbassoon_c3_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "vib_psbassoon_c3_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "vib_psbassoon_c3_v2_2",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "D#3",
+      "sample": "sus_psbassoon_ds3_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "D#3",
+      "sample": "sus_psbassoon_ds3_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "E3",
+      "sample": "stac_psbassoon_e3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "E3",
+      "sample": "vib_psbassoon_e3_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "E3",
+      "sample": "stac_psbassoon_e3_v2_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "E3",
+      "sample": "vib_psbassoon_e3_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "E3",
+      "sample": "vib_psbassoon_e3_v2_2",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "stac_psbassoon_g3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G3",
+      "sample": "vib_psbassoon_g3_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G3",
+      "sample": "stac_psbassoon_g3_v2_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "vib_psbassoon_g3_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G#3",
+      "sample": "sus_psbassoon_gs3_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G#3",
+      "sample": "sus_psbassoon_gs3_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "A3",
+      "sample": "sus_psbassoon_a3_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "A3",
+      "sample": "vib_psbassoon_a3_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "A3",
+      "sample": "sus_psbassoon_a3_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "A3",
+      "sample": "vib_psbassoon_a3_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C4",
+      "sample": "stac_psbassoon_c4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C4",
+      "sample": "sus_psbassoon_c4_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C4",
+      "sample": "vib_psbassoon_c4_v1_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C4",
+      "sample": "stac_psbassoon_c4_v2_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C4",
+      "sample": "sus_psbassoon_c4_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C4",
+      "sample": "vib_psbassoon_c4_v2_1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "D#4",
+      "sample": "sus_psbassoon_ds4_v2_1",
+      "loVel": 0,
+      "hiVel": 127
+    }
+  ]
 }
